@@ -1,5 +1,5 @@
-/build/
-/install/
-/log/
-/resource/
-/test/
+**/build/
+**/install/
+**/log/
+**/resource/
+**/test/
