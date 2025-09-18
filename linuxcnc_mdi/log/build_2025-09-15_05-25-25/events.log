@@ -1,0 +1,84 @@
+[0.000000] (-) TimerEvent: {}
+[0.000357] (linuxcnc_mdi) JobQueued: {'identifier': 'linuxcnc_mdi', 'dependencies': OrderedDict()}
+[0.001021] (linuxcnc_mdi) JobStarted: {'identifier': 'linuxcnc_mdi'}
+[0.099696] (-) TimerEvent: {}
+[0.200019] (-) TimerEvent: {}
+[0.300358] (-) TimerEvent: {}
+[0.400701] (-) TimerEvent: {}
+[0.501076] (-) TimerEvent: {}
+[0.601420] (-) TimerEvent: {}
+[0.701771] (-) TimerEvent: {}
+[0.802096] (-) TimerEvent: {}
+[0.902415] (-) TimerEvent: {}
+[1.002738] (-) TimerEvent: {}
+[1.103089] (-) TimerEvent: {}
+[1.203451] (-) TimerEvent: {}
+[1.303791] (-) TimerEvent: {}
+[1.404118] (-) TimerEvent: {}
+[1.504481] (-) TimerEvent: {}
+[1.604838] (-) TimerEvent: {}
+[1.705189] (-) TimerEvent: {}
+[1.805512] (-) TimerEvent: {}
+[1.905847] (-) TimerEvent: {}
+[2.006177] (-) TimerEvent: {}
+[2.106539] (-) TimerEvent: {}
+[2.206855] (-) TimerEvent: {}
+[2.307205] (-) TimerEvent: {}
+[2.407537] (-) TimerEvent: {}
+[2.431666] (linuxcnc_mdi) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', 'build/linuxcnc_mdi', 'build', '--build-base', '/ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/build', 'install', '--record', '/ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/ros2_ws/src/linuxcnc_mdi', 'env': {'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'ros2-jazzy', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/ros2_ws/src', 'ROS_PYTHON_VERSION': '3', 'PS1': '\\[\x1b[01;32m\\]ROS2-\\h\\[\x1b[00m\\]:\\[\x1b[01;34m\\]\\w\\[\x1b[00m\\]$', 'COLCON_PREFIX_PATH': '/ros2_ws/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'QT_X11_NO_MITSHM': '1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'DISPLAY': ':0.0', 'LANG': 'C.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_fastrtps_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/ros2_ws/install/linuxcnc_mdi:/opt/ros/jazzy', 'DEBIAN_FRONTEND': 'noninteractive', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/lib/python3.12/site-packages:/ros2_ws/install/linuxcnc_mdi/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'TZ': 'Etc/UTC', 'COLCON': '1', 'ROS_WORKSPACE': '/ros2_ws', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[2.507649] (-) TimerEvent: {}
+[2.608039] (-) TimerEvent: {}
+[2.708424] (-) TimerEvent: {}
+[2.808798] (-) TimerEvent: {}
+[2.909271] (-) TimerEvent: {}
+[3.009596] (-) TimerEvent: {}
+[3.109930] (-) TimerEvent: {}
+[3.210317] (-) TimerEvent: {}
+[3.295324] (linuxcnc_mdi) StdoutLine: {'line': b'running egg_info\n'}
+[3.296202] (linuxcnc_mdi) StdoutLine: {'line': b'creating build/linuxcnc_mdi/linuxcnc_mdi.egg-info\n'}
+[3.310419] (-) TimerEvent: {}
+[3.375711] (linuxcnc_mdi) StdoutLine: {'line': b'writing build/linuxcnc_mdi/linuxcnc_mdi.egg-info/PKG-INFO\n'}
+[3.376525] (linuxcnc_mdi) StdoutLine: {'line': b'writing dependency_links to build/linuxcnc_mdi/linuxcnc_mdi.egg-info/dependency_links.txt\n'}
+[3.376981] (linuxcnc_mdi) StdoutLine: {'line': b'writing entry points to build/linuxcnc_mdi/linuxcnc_mdi.egg-info/entry_points.txt\n'}
+[3.377407] (linuxcnc_mdi) StdoutLine: {'line': b'writing requirements to build/linuxcnc_mdi/linuxcnc_mdi.egg-info/requires.txt\n'}
+[3.377650] (linuxcnc_mdi) StdoutLine: {'line': b'writing top-level names to build/linuxcnc_mdi/linuxcnc_mdi.egg-info/top_level.txt\n'}
+[3.377860] (linuxcnc_mdi) StdoutLine: {'line': b"writing manifest file 'build/linuxcnc_mdi/linuxcnc_mdi.egg-info/SOURCES.txt'\n"}
+[3.410537] (-) TimerEvent: {}
+[3.510928] (-) TimerEvent: {}
+[3.537752] (linuxcnc_mdi) StdoutLine: {'line': b"reading manifest file 'build/linuxcnc_mdi/linuxcnc_mdi.egg-info/SOURCES.txt'\n"}
+[3.539387] (linuxcnc_mdi) StdoutLine: {'line': b"writing manifest file 'build/linuxcnc_mdi/linuxcnc_mdi.egg-info/SOURCES.txt'\n"}
+[3.539715] (linuxcnc_mdi) StdoutLine: {'line': b'running build\n'}
+[3.539956] (linuxcnc_mdi) StdoutLine: {'line': b'running build_py\n'}
+[3.540187] (linuxcnc_mdi) StdoutLine: {'line': b'creating /ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/build\n'}
+[3.540446] (linuxcnc_mdi) StdoutLine: {'line': b'creating /ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/build/lib\n'}
+[3.540709] (linuxcnc_mdi) StdoutLine: {'line': b'creating /ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/build/lib/linuxcnc_mdi\n'}
+[3.540882] (linuxcnc_mdi) StdoutLine: {'line': b'copying linuxcnc_mdi/websocket_client.py -> /ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/build/lib/linuxcnc_mdi\n'}
+[3.541138] (linuxcnc_mdi) StdoutLine: {'line': b'copying linuxcnc_mdi/__init__.py -> /ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/build/lib/linuxcnc_mdi\n'}
+[3.541384] (linuxcnc_mdi) StdoutLine: {'line': b'running install\n'}
+[3.559564] (linuxcnc_mdi) StdoutLine: {'line': b'running install_lib\n'}
+[3.611057] (-) TimerEvent: {}
+[3.637861] (linuxcnc_mdi) StdoutLine: {'line': b'creating /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/lib/python3.12/site-packages/linuxcnc_mdi\n'}
+[3.638317] (linuxcnc_mdi) StdoutLine: {'line': b'copying /ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/build/lib/linuxcnc_mdi/websocket_client.py -> /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/lib/python3.12/site-packages/linuxcnc_mdi\n'}
+[3.638553] (linuxcnc_mdi) StdoutLine: {'line': b'copying /ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/build/lib/linuxcnc_mdi/__init__.py -> /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/lib/python3.12/site-packages/linuxcnc_mdi\n'}
+[3.639637] (linuxcnc_mdi) StdoutLine: {'line': b'byte-compiling /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/lib/python3.12/site-packages/linuxcnc_mdi/websocket_client.py to websocket_client.cpython-312.pyc\n'}
+[3.642744] (linuxcnc_mdi) StdoutLine: {'line': b'byte-compiling /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/lib/python3.12/site-packages/linuxcnc_mdi/__init__.py to __init__.cpython-312.pyc\n'}
+[3.643153] (linuxcnc_mdi) StdoutLine: {'line': b'running install_data\n'}
+[3.643388] (linuxcnc_mdi) StdoutLine: {'line': b'creating /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/share/ament_index\n'}
+[3.643611] (linuxcnc_mdi) StdoutLine: {'line': b'creating /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/share/ament_index/resource_index\n'}
+[3.643851] (linuxcnc_mdi) StdoutLine: {'line': b'creating /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/share/ament_index/resource_index/packages\n'}
+[3.644021] (linuxcnc_mdi) StdoutLine: {'line': b'copying resource/linuxcnc_mdi -> /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/share/ament_index/resource_index/packages\n'}
+[3.644223] (linuxcnc_mdi) StdoutLine: {'line': b'copying package.xml -> /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/share/linuxcnc_mdi\n'}
+[3.644433] (linuxcnc_mdi) StdoutLine: {'line': b'running install_egg_info\n'}
+[3.711158] (-) TimerEvent: {}
+[3.727291] (linuxcnc_mdi) StdoutLine: {'line': b'Copying build/linuxcnc_mdi/linuxcnc_mdi.egg-info to /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/lib/python3.12/site-packages/linuxcnc_mdi-0.0.0-py3.12.egg-info\n'}
+[3.729200] (linuxcnc_mdi) StdoutLine: {'line': b'running install_scripts\n'}
+[3.811265] (-) TimerEvent: {}
+[3.911597] (-) TimerEvent: {}
+[4.011944] (-) TimerEvent: {}
+[4.112273] (-) TimerEvent: {}
+[4.178475] (linuxcnc_mdi) StdoutLine: {'line': b'Installing linuxcnc_mdi_node script to /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/lib/linuxcnc_mdi\n'}
+[4.179210] (linuxcnc_mdi) StdoutLine: {'line': b"writing list of installed files to '/ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/install.log'\n"}
+[4.212400] (-) TimerEvent: {}
+[4.240691] (linuxcnc_mdi) CommandEnded: {'returncode': 0}
+[4.260873] (linuxcnc_mdi) JobEnded: {'identifier': 'linuxcnc_mdi', 'rc': 0}
+[4.262159] (-) EventReactorShutdown: {}

@@ -1,0 +1,35 @@
+running egg_info
+creating build/linuxcnc_mdi/linuxcnc_mdi.egg-info
+writing build/linuxcnc_mdi/linuxcnc_mdi.egg-info/PKG-INFO
+writing dependency_links to build/linuxcnc_mdi/linuxcnc_mdi.egg-info/dependency_links.txt
+writing entry points to build/linuxcnc_mdi/linuxcnc_mdi.egg-info/entry_points.txt
+writing requirements to build/linuxcnc_mdi/linuxcnc_mdi.egg-info/requires.txt
+writing top-level names to build/linuxcnc_mdi/linuxcnc_mdi.egg-info/top_level.txt
+writing manifest file 'build/linuxcnc_mdi/linuxcnc_mdi.egg-info/SOURCES.txt'
+reading manifest file 'build/linuxcnc_mdi/linuxcnc_mdi.egg-info/SOURCES.txt'
+writing manifest file 'build/linuxcnc_mdi/linuxcnc_mdi.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/build
+creating /ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/build/lib
+creating /ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/build/lib/linuxcnc_mdi
+copying linuxcnc_mdi/websocket_client.py -> /ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/build/lib/linuxcnc_mdi
+copying linuxcnc_mdi/__init__.py -> /ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/build/lib/linuxcnc_mdi
+running install
+running install_lib
+creating /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/lib/python3.12/site-packages/linuxcnc_mdi
+copying /ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/build/lib/linuxcnc_mdi/websocket_client.py -> /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/lib/python3.12/site-packages/linuxcnc_mdi
+copying /ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/build/lib/linuxcnc_mdi/__init__.py -> /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/lib/python3.12/site-packages/linuxcnc_mdi
+byte-compiling /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/lib/python3.12/site-packages/linuxcnc_mdi/websocket_client.py to websocket_client.cpython-312.pyc
+byte-compiling /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/lib/python3.12/site-packages/linuxcnc_mdi/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/share/ament_index
+creating /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/share/ament_index/resource_index
+creating /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/share/ament_index/resource_index/packages
+copying resource/linuxcnc_mdi -> /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/share/ament_index/resource_index/packages
+copying package.xml -> /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/share/linuxcnc_mdi
+running install_egg_info
+Copying build/linuxcnc_mdi/linuxcnc_mdi.egg-info to /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/lib/python3.12/site-packages/linuxcnc_mdi-0.0.0-py3.12.egg-info
+running install_scripts
+Installing linuxcnc_mdi_node script to /ros2_ws/src/linuxcnc_mdi/install/linuxcnc_mdi/lib/linuxcnc_mdi
+writing list of installed files to '/ros2_ws/src/linuxcnc_mdi/build/linuxcnc_mdi/install.log'

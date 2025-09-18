@@ -1,0 +1,2 @@
+[console_scripts]
+linuxcnc_mdi_node = linuxcnc_mdi.linuxcnc_mdi_node:main
